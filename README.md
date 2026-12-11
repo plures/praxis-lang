@@ -9,10 +9,7 @@ Broad language support via NAPI.
 > Status: **v0.1.0 released** ([releases](https://github.com/plures/praxis-lang/releases)).
 > Consolidation epic (M0-M8) is complete: this repo is the single source of
 > truth for the `.px` language, replacing the sprawl previously spread across
-> four repos (`praxis`, `pluresdb`, `pares-radix`, `pares-agens`). See
-> [`docs/epic/ADR-praxis-lang-single-source-of-truth.md`](docs/epic/ADR-praxis-lang-single-source-of-truth.md)
-> for the design and [`docs/epic/PRAXIS-LANG-TRACKER.md`](docs/epic/PRAXIS-LANG-TRACKER.md)
-> for full migration history.
+> four repos (`praxis`, `pluresdb`, `pares-radix`, `pares-agens`). See> four repos (`praxis`, `pluresdb`, `pares-radix`, `pares-agens`). See [PX Grammar Cheatsheet](https://github.com/plures/praxis-lang/blob/main/docs/px-grammar-cheatsheet.md) to get started.
 >
 > Rust crates are release-validated in CI with `cargo publish --dry-run` for
 > the dependency root and `cargo package --workspace` for the coordinated
